@@ -26,6 +26,7 @@ Building and improving this Ansible role have been sponsored by my current and p
   - [postgresql_backup_retention](#postgresql_backup_retention)
   - [postgresql_ctl_options](#postgresql_ctl_options)
   - [postgresql_default_hba](#postgresql_default_hba)
+  - [postgresql_exporter_arch](#postgresql_exporter_arch)
   - [postgresql_exporter_args](#postgresql_exporter_args)
   - [postgresql_exporter_download](#postgresql_exporter_download)
   - [postgresql_exporter_enabled](#postgresql_exporter_enabled)
@@ -201,6 +202,16 @@ postgresql_default_hba:
     method: md5
 ```
 
+### postgresql_exporter_arch
+
+Target system architecture of the binary
+
+#### Default value
+
+```YAML
+postgresql_exporter_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
+```
+
 ### postgresql_exporter_args
 
 Optional list of additional arguments for the postgresql exporter
@@ -218,7 +229,7 @@ URL to the apache exporter to install
 #### Default value
 
 ```YAML
-postgresql_exporter_download: https://github.com/prometheus-community/postgres_exporter/releases/download/v{{ postgresql_exporter_version }}/postgres_exporter-{{ postgresql_exporter_version }}.linux-amd64.tar.gz
+postgresql_exporter_download: https://github.com/prometheus-community/postgres_exporter/releases/download/v{{ postgresql_exporter_version }}/postgres_exporter-{{ postgresql_exporter_version }}.linux-{{ postgresql_exporter_arch }}.tar.gz
 ```
 
 ### postgresql_exporter_enabled
@@ -603,7 +614,7 @@ postgresql_superuser_reserved_connections: 3
 #### Default value
 
 ```YAML
-postgresql_version: "{{ '14' if ansible_facts['distribution_version'] is version('20.04', '>') else ('12' if ansible_facts['distribution_version'] is version('18.04', '>') else '10') }}"
+postgresql_version: "{{ '16' if ansible_facts['distribution_version'] is version('24.04', '>=') else '14' if ansible_facts['distribution_version'] is version('20.04', '>') else ('12' if ansible_facts['distribution_version'] is version('18.04', '>') else '10') }}"
 ```
 
 ## Discovered Tags
