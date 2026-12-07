@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.1.0](https://github.com/rolehippie/postgresql/compare/v3.0.0...v3.1.0) (2026-12-07)
+
+* automated release update [skip ci] ([3270067](https://github.com/rolehippie/postgresql/commit/3270067033f2cfdccb3af7506b8eea66675a4689))
+* automated release update [skip ci] ([27ef772](https://github.com/rolehippie/postgresql/commit/27ef772df3b4f754d1e62850394f523e544e8841))
+* automated release update [skip ci] ([15606ff](https://github.com/rolehippie/postgresql/commit/15606ff76e5e0f7f882f1f1c5bb5e186f71d0822))
+* automated release update [skip ci] ([3cbb495](https://github.com/rolehippie/postgresql/commit/3cbb495699feb55881a5d330fbbac5df76a81344))
+* automated release update [skip ci] ([7a5d803](https://github.com/rolehippie/postgresql/commit/7a5d80320cd4f77d0018b843dc1828678c95ff45))
+* automated release update [skip ci] ([76b881a](https://github.com/rolehippie/postgresql/commit/76b881a437e73a5bec2242c832ee6583a13f598c))
+* automated release update [skip ci] ([cad8222](https://github.com/rolehippie/postgresql/commit/cad8222e2fc4014092ee91ef6ac892d864463208))
+* automated release update [skip ci] ([3beee55](https://github.com/rolehippie/postgresql/commit/3beee55b5df184732b5d935412d2f77d95b292a3))
+* automated release update [skip ci] ([7908fde](https://github.com/rolehippie/postgresql/commit/7908fde5b01814345a38371c8a1b842b90521025))
+
+### Features
+
+* extend arch detection list to all available values ([ef39106](https://github.com/rolehippie/postgresql/commit/ef391061e43eb580bb26d61ba67ed4d46b061c50))
+
 ## [3.0.0](https://github.com/rolehippie/postgresql/compare/v2.8.0...v3.0.0) (2026-09-21)
 
 ### Dependencies
