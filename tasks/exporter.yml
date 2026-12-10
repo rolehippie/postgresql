@@ -34,7 +34,7 @@
   notify:
     - Restart postgresql-exporter
   ansible.builtin.copy:
-    src: "/usr/local/src/postgres_exporter-{{ postgresql_exporter_version }}.linux-amd64/postgres_exporter"
+    src: "/usr/local/src/postgres_exporter-{{ postgresql_exporter_version }}.linux-{{ postgresql_exporter_arch }}/postgres_exporter"
     dest: /usr/bin/postgresql-exporter
     remote_src: true
     owner: root
@@ -83,7 +83,7 @@
 
 - name: Remove install directory
   ansible.builtin.file:
-    path: "/usr/local/src/postgres_exporter-{{ postgresql_exporter_version }}.linux-amd64"
+    path: "/usr/local/src/postgres_exporter-{{ postgresql_exporter_version }}.linux-{{ postgresql_exporter_arch }}"
     state: absent
   tags:
     - postgresql
