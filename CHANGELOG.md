@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.2.0](https://github.com/rolehippie/postgresql/compare/v3.1.0...v3.2.0) (2026-12-15)
+
+### Features
+
+* improve testing behavior ([3e6c206](https://github.com/rolehippie/postgresql/commit/3e6c20698beac814276204f4ac1abe0c97410d9d))
+
 ## [3.1.0](https://github.com/rolehippie/postgresql/compare/v3.0.0...v3.1.0) (2026-12-07)
 
 * automated release update [skip ci] ([3270067](https://github.com/rolehippie/postgresql/commit/3270067033f2cfdccb3af7506b8eea66675a4689))
