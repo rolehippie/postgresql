@@ -242,7 +242,7 @@ postgresql_exporter_enabled: true
 
 # @var postgresql_exporter_version:description: Version of the apache exporter to install
 # renovate: datasource=github-releases depName=prometheus-community/postgres_exporter
-postgresql_exporter_version: 0.20.1
+postgresql_exporter_version: 0.21.1
 
 # @var postgresql_exporter_arch:description: Target system architecture of the binary
 postgresql_exporter_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
